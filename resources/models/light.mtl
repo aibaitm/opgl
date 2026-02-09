@@ -1,0 +1,24 @@
+# Blender 5.0.1 MTL File: 'industrial_wall_sconce_4k.blend'
+# www.blender.org
+
+newmtl industrial_wall_sconce
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Kd C:/Users/b/AppData/Local/Temp/c9d7e0aa-34a0-453f-b3e6-b3cb62c55a40_industrial_wall_sconce_4k.blend.zip.a40/textures/industrial_wall_sconce_diff_4k.jpg
+map_Ns C:/Users/b/AppData/Local/Temp/c9d7e0aa-34a0-453f-b3e6-b3cb62c55a40_industrial_wall_sconce_4k.blend.zip.a40/textures/industrial_wall_sconce_rough_4k.exr
+map_refl C:/Users/b/AppData/Local/Temp/c9d7e0aa-34a0-453f-b3e6-b3cb62c55a40_industrial_wall_sconce_4k.blend.zip.a40/textures/industrial_wall_sconce_metal_4k.exr
+map_Bump -bm 1.000000 C:/Users/b/AppData/Local/Temp/c9d7e0aa-34a0-453f-b3e6-b3cb62c55a40_industrial_wall_sconce_4k.blend.zip.a40/textures/industrial_wall_sconce_nor_gl_4k.exr
+
+newmtl industrial_wall_sconce_bulb
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/b/AppData/Local/Temp/c9d7e0aa-34a0-453f-b3e6-b3cb62c55a40_industrial_wall_sconce_4k.blend.zip.a40/textures/industrial_wall_sconce_bulb_diff_4k.png
+map_Ns C:/Users/b/AppData/Local/Temp/c9d7e0aa-34a0-453f-b3e6-b3cb62c55a40_industrial_wall_sconce_4k.blend.zip.a40/textures/industrial_wall_sconce_rough_4k.exr

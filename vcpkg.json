@@ -1,0 +1,14 @@
+{
+  "name": "opengllearning",
+  "version": "1.0.0",
+  "dependencies": [
+    "assimp",
+    "glfw3",
+    "glew",
+    "glm",
+    "imgui",
+    "openexr",
+    "stb"
+  ],
+  "builtin-baseline": "aa2d37682e3318d93aef87efa7b0e88e81cd3d59"
+}

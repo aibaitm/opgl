@@ -1,0 +1,30 @@
+# Build directories
+build/
+output/bin/
+output/resources/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# MSVC
+*.suo
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.ilk
+*.pdb
+*.opendb
+*.ipdb
+
+# IDE
+.vs/
+.vscode/settings.json
+.idea/
+
+# vcpkg
+vcpkg_installed/
